@@ -1,0 +1,64 @@
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0 0 4px;
+}
+
+.header p {
+  margin: 0;
+  opacity: 0.8;
+}
+
+.sound {
+  padding: 10px 18px;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  cursor: pointer;
+  background: transparent;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  opacity: 0.85;
+}
+
+.soundOn {
+  color: #fff;
+  background: #1f9d55;
+  border-color: #1f9d55;
+  opacity: 1;
+}
+
+.hint {
+  margin: 0 0 20px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  border-left: 4px solid #febe10;
+  background: rgba(254, 190, 16, 0.12);
+  border-radius: 6px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

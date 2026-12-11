@@ -1,0 +1,89 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--muted);
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding-top: 12px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.genre {
+  padding: 2px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--surface-2);
+  border-radius: 999px;
+}
+
+.rating {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.title {
+  margin: 10px 0 2px;
+  font-size: 1.1rem;
+}
+
+.meta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.summary {
+  flex: 1;
+  margin: 8px 0 14px;
+  font-size: 0.9rem;
+  color: #c7cbd6;
+}
+
+.button {
+  width: 100%;
+}
+
+/* Small phones: two cards per row, so keep them compact. */
+@media (max-width: 480px) {
+  .card {
+    padding: 8px;
+  }
+
+  .summary {
+    display: none;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .meta {
+    margin-bottom: 10px;
+  }
+
+  .button {
+    margin-top: auto;
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,23 @@
+.stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star {
+  padding: 0 2px;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: #3a4050;
+  cursor: pointer;
+  background: none;
+  border: none;
+  transition: transform 0.1s ease, color 0.1s ease;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+.filled {
+  color: var(--accent);
+}

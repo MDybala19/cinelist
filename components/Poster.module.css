@@ -1,0 +1,51 @@
+.poster {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 14px;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.poster::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 80% 15%, rgba(255, 255, 255, 0.18), transparent 55%);
+}
+
+.title {
+  position: relative;
+  z-index: 1;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.15;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.year {
+  position: relative;
+  z-index: 1;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.small {
+  width: 72px;
+  padding: 8px;
+}
+
+.small .title {
+  font-size: 0.65rem;
+}
+
+.small .year {
+  display: none;
+}
+
+.large .title {
+  font-size: 1.6rem;
+}
